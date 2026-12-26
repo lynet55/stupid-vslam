@@ -1,0 +1,12 @@
+[project]
+name = "stupid-vslam"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.4.6",
+    "opencv-python>=5.1.0.95",
+    "rerun-sdk>=0.47.0",
+]
+
+[tool.uv]
+package = false
